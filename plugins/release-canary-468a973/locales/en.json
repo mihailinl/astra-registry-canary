@@ -1,4 +1,4 @@
 {
   "listing.name": "Release Canary 468a973",
-  "listing.description": "An Astra plugin"
+  "listing.description": "A test fixture, not a plugin for users: the registry release canary (BOT-88) for plugin-release.yml at 468a973 (the release CLI pin cli-v0.5.2, with the macOS arm64 leg), allowlisted in trust.json serial 6"
 }
